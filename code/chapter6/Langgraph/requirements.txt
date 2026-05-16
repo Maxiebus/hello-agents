@@ -1,4 +1,4 @@
 langgraph==1.0.0a3
-langchain_openai==0.3.33
+langchain_openai==1.1.14
 python-dotenv
 tavily-python
