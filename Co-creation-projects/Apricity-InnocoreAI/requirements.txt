@@ -23,7 +23,7 @@ qdrant-client==1.16.0
 
 # Deep Learning
 torch==2.9.1
-transformers==4.57.1
+transformers==5.5.0
 sentence-transformers==5.1.2
 safetensors==0.7.0
 
